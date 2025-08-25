@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white"
+    tools:context=".presenter.auth.recover.RecoverFragment">
+
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent">
+
+      <com.google.android.material.appbar.AppBarLayout
+          android:id="@+id/appBarLayout"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:background="@color/white"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent">
+
+
+          <androidx.appcompat.widget.Toolbar
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+               >
+
+              <TextView
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layout_gravity="center_horizontal"
+                  android:text="Recuperar Conta"/>
+
+          </androidx.appcompat.widget.Toolbar>
+
+      </com.google.android.material.appbar.AppBarLayout>
+
+      <TextView
+          android:id="@+id/textView3"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_margin="24dp"
+          android:text="Digite seu e-mail te enviaremos um link para vc alterar sua senha."
+          android:textAlignment="center"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintHorizontal_bias="0.333"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/appBarLayout" />
+
+      <TextView
+
+          android:id="@+id/textView4"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_margin="24dp"
+          android:text="Email"
+          android:textColor="@color/color_default"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+      <EditText
+          android:id="@+id/edit_email"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginHorizontal="24dp"
+          android:layout_marginTop="16dp"
+          android:background="@drawable/bg_edit_square"
+          android:drawableStart="@drawable/ic_email_fill"
+          android:drawablePadding="8dp"
+          android:drawableTint="@color/color_default"
+          android:hint="Digite seu Email"
+          android:padding="14dp"
+          android:textColorHint="@color/color_default"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/textView4" />
+
+      <com.google.android.material.button.MaterialButton
+          android:id="@+id/btn_send"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_margin="24dp"
+          android:background="@drawable/bg_btn"
+          android:text="Enviar Email"
+          app:backgroundTint="@null"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/edit_email"
+          app:layout_editor_absoluteY="177dp" />
+
+      <ProgressBar
+          android:id="@+id/progressBar2"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/color_default"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintHorizontal_bias="0.5"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/btn_send" />
+
+  </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
